@@ -1,6 +1,6 @@
 #include<stdio.h>
 #include<stdlib.h>
-
+#pragma pack (1)
 typedef struct node
 {
     int data;
