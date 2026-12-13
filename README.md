@@ -1,11 +1,10 @@
 # DS
 Data Structures 
+-----------------------------------------------------------------------
  Language - C Programming
+-----------------------------------------------------------------------
 
 1.SINGLY LINEAR LINKLIST
-
-A simple C implementation of a singly linked list with node insertion,
-deletion, traversal, counting, and position-based operations.
 
 Operations Performed
 
@@ -17,5 +16,10 @@ Operations Performed
 6. Count() – Count the total number of nodes.
 7. InsertAtPos() – Insert a node at a specific position.
 8. DeleteAtPos() – Delete a node from a specific position.
+ ------------------------------------------------------------------------
 
+2.DOUBLY LINEAR LINKLIST
+
+
+1.
 
