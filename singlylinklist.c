@@ -1,6 +1,6 @@
 #include<stdio.h>
 #include<stdlib.h>
-
+c:\Users\theitsystem\Desktop\LB\program501.c
 typedef struct node
 {
     int data;
