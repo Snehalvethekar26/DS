@@ -27,7 +27,6 @@ void InsertFirst(PPNODE first,int iNo)
          (*first)->prev=newn;
          *first=newn;
     }
-
 }
 void InsertLast(PPNODE first,int iNo)
 {
@@ -71,12 +70,12 @@ void DeleteFirst(PPNODE first)
   else        
   {
     temp=*first;
+
     *first=(*first)->next;
     (*first)->prev=NULL;
 
     free(temp); 
   } 
-  
 }
 void DeleteLast(PPNODE first)
 
@@ -113,8 +112,7 @@ void Display(PNODE first)
         {
             printf("|%d|<=>",first->data);
             first=first->next;
-        }
-    
+        }  
 }
 int Count(PNODE first)
 {   
@@ -202,7 +200,7 @@ void DeleteAtPos(PPNODE first,int iPos)
        temp->next=target->next;
        target->next->prev=temp;
     
-free(target);
+      free(target);
     }
 }
 
